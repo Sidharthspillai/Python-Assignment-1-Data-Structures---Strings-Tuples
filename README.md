@@ -8,7 +8,6 @@ The objective was to understand and implement fundamental Python data structures
 
 ## Tools Used
 
-- **Python 3.13**
 - **Visual Studio Code (VS Code)**
 
 ## Work Completed
